@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  carcols.meta — Defines modkit slots and light configurations.
+
+  IMPORTANT:
+  - <id> in the modkit should be a unique value (use large numbers like 50000+ to avoid conflicts).
+  - Each <Item> under <kitItems> represents a vehicle mod slot (spoiler, bumper, exhaust, etc.).
+  - The <id> values for individual items correspond to GTA V mod types:
+      0=Spoiler, 1=FrontBumper, 2=RearBumper, 3=SideSkirt, 4=Exhaust,
+      5=Frame, 6=Grille, 7=Hood, 8=Fender, 9=RightFender,
+      10=Roof, 11=Engine, 12=Brakes, 13=Transmission, 14=Horn,
+      22=Xenon, 23=FrontWheels, 24=BackWheels, 25=PlateHolder,
+      48=Livery
+-->
+<CVehicleModelInfoVarGlobal>
+  <Kits>
+    <Item>
+      <!-- Unique mod kit ID — use a high number (50000+) to avoid base game conflicts -->
+      <id value="50001" />
+      <kitName>yourcar_modkit</kitName>
+      <kitType>MKT_SPECIAL</kitType>
+      <kitItems>
+        <!-- Spoiler — each variation is a different 3D model option -->
+        <Item>
+          <id value="0" />
+          <linkedModels />
+        </Item>
+
+        <!-- Front bumper -->
+        <Item>
+          <id value="1" />
+          <linkedModels />
+        </Item>
+
+        <!-- Rear bumper -->
+        <Item>
+          <id value="2" />
+          <linkedModels />
+        </Item>
+
+        <!-- Side skirts -->
+        <Item>
+          <id value="3" />
+          <linkedModels />
+        </Item>
+
+        <!-- Exhaust -->
+        <Item>
+          <id value="4" />
+          <linkedModels />
+        </Item>
+
+        <!-- Grille -->
+        <Item>
+          <id value="6" />
+          <linkedModels />
+        </Item>
+
+        <!-- Hood -->
+        <Item>
+          <id value="7" />
+          <linkedModels />
+        </Item>
+      </kitItems>
+    </Item>
+  </Kits>
+
+  <!--
+    Lights — defines siren/emergency light patterns.
+    Only needed for emergency vehicles (police, ambulance, fire).
+    Remove this entire <Lights> section for civilian vehicles.
+  -->
+  <Lights>
+    <Item>
+      <!-- Unique light settings ID — use a high number to avoid conflicts -->
+      <id value="50001" />
+      <name>yourcar_lights</name>
+      <Sirens>
+        <sequencerBpm value="600" />
+        <Lights>
+          <!-- Left red light -->
+          <Item>
+            <rotation>
+              <delta value="0.000000" />
+              <start value="0.000000" />
+              <speed value="2.000000" />
+              <sequencer value="2863267840" />
+              <multiples value="1" />
+              <direction value="false" />
+              <syncToBpm value="true" />
+            </rotation>
+            <flashiness>
+              <delta value="0.000000" />
+              <start value="0.000000" />
+              <speed value="2.000000" />
+              <sequencer value="2863267840" />
+              <multiples value="1" />
+              <direction value="false" />
+              <syncToBpm value="true" />
+            </flashiness>
+            <corona>
+              <intensity value="0.000000" />
+              <size value="0.000000" />
+              <pull value="0.000000" />
+              <faceCamera value="false" />
+            </corona>
+            <color value="0xFFFF0000" />
+            <intensity value="0.500000" />
+            <lightGroup value="0" />
+            <rotate value="false" />
+            <scale value="true" />
+            <scaleFactor value="2" />
+            <flash value="true" />
+            <light value="true" />
+            <spotLight value="false" />
+            <castShadows value="false" />
+          </Item>
+
+          <!-- Right blue light -->
+          <Item>
+            <rotation>
+              <delta value="0.000000" />
+              <start value="0.000000" />
+              <speed value="2.000000" />
+              <sequencer value="1431633920" />
+              <multiples value="1" />
+              <direction value="false" />
+              <syncToBpm value="true" />
+            </rotation>
+            <flashiness>
+              <delta value="0.000000" />
+              <start value="0.000000" />
+              <speed value="2.000000" />
+              <sequencer value="1431633920" />
+              <multiples value="1" />
+              <direction value="false" />
+              <syncToBpm value="true" />
+            </flashiness>
+            <corona>
+              <intensity value="0.000000" />
+              <size value="0.000000" />
+              <pull value="0.000000" />
+              <faceCamera value="false" />
+            </corona>
+            <color value="0xFF0000FF" />
+            <intensity value="0.500000" />
+            <lightGroup value="0" />
+            <rotate value="false" />
+            <scale value="true" />
+            <scaleFactor value="2" />
+            <flash value="true" />
+            <light value="true" />
+            <spotLight value="false" />
+            <castShadows value="false" />
+          </Item>
+        </Lights>
+      </Sirens>
+    </Item>
+  </Lights>
+</CVehicleModelInfoVarGlobal>

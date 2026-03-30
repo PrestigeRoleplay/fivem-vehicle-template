@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  handling.meta — Controls all physics, performance, and driving feel.
+
+  IMPORTANT:
+  - <handlingName> must match the <handlingId> in vehicles.meta.
+  - All values below are realistic defaults for a mid-range sport sedan.
+  - Tweak values incrementally — small changes have big effects.
+  - Mass is in kilograms. Coordinates are in meters (X=left/right, Y=front/back, Z=up/down).
+-->
+<CHandlingDataMgr>
+  <HandlingData>
+    <Item type="CHandlingData">
+      <!-- Must match <handlingId> in vehicles.meta (UPPERCASE) -->
+      <handlingName>YOURCAR</handlingName>
+
+      <!-- ===== PHYSICAL PROPERTIES ===== -->
+
+      <!-- Vehicle mass in kg. Affects collisions, braking, and acceleration feel.
+           Typical: compact=1200, sedan=1600, SUV=2200, truck=3500 -->
+      <fMass value="1600.000000" />
+
+      <!-- Initial drag coefficient. Higher = more air resistance = lower top speed.
+           Typical range: 2.0 - 12.0. Most cars: 6.0 - 10.0 -->
+      <fInitialDragCoeff value="8.500000" />
+
+      <!-- Percentage of downforce applied (0.0 - 1.0). Only relevant for very fast cars. -->
+      <fDownforceModifier value="1.000000" />
+
+      <!-- Population percentage — not typically used in FiveM add-ons -->
+      <fPopUpLightRotation value="0.000000" />
+
+      <!-- ===== TRANSMISSION ===== -->
+
+      <!-- Number of forward gears (1-8). Sport cars usually 6, economy 5. -->
+      <nInitialDriveGears value="6" />
+
+      <!-- Initial drive force. Raw engine power multiplier.
+           Typical: economy=0.25, sport=0.35, super=0.40+ -->
+      <fInitialDriveForce value="0.340000" />
+
+      <!-- Drive inertia — how fast the engine revs up. Lower = snappier.
+           Typical range: 0.8 - 1.2 -->
+      <fDriveInertia value="1.000000" />
+
+      <!-- Shift-up and shift-down RPM. 0.0 - 1.0 range.
+           ClutchChange: speed of gear shifts (lower = faster) -->
+      <fClutchChangeRateScaleUpShift value="2.500000" />
+      <fClutchChangeRateScaleDownShift value="2.000000" />
+
+      <!-- Max flat velocity in km/h. The absolute top speed limit.
+           Typical: economy=150, sport=220, super=340 -->
+      <fInitialDriveMaxFlatVel value="220.000000" />
+
+      <!-- ===== BRAKING ===== -->
+
+      <!-- Brake force. Higher = stronger brakes.
+           Typical: economy=0.5, sport=0.8, super=1.0+ -->
+      <fBrakeForce value="0.800000" />
+
+      <!-- Brake bias front (0.0 - 1.0). 0.5 = even. Most cars: 0.55 - 0.70.
+           Higher = more front braking. Too high = rear slides on braking. -->
+      <fBrakeBiasFront value="0.650000" />
+
+      <!-- Handbrake force multiplier -->
+      <fHandBrakeForce value="0.800000" />
+
+      <!-- ===== STEERING ===== -->
+
+      <!-- Steering lock angle in degrees. Lower = tighter turning radius.
+           Typical: 35 - 45 -->
+      <fSteeringLock value="40.000000" />
+
+      <!-- ===== TRACTION ===== -->
+
+      <!-- Maximum grip. Higher = more traction. Typical: 2.2 - 2.8 for sport -->
+      <fTractionCurveMax value="2.500000" />
+
+      <!-- Minimum traction (when sliding). Typical: 1.8 - 2.4 -->
+      <fTractionCurveMin value="2.100000" />
+
+      <!-- Lateral grip curve. Lower = easier to break traction. Typical: 0.1 - 0.2 -->
+      <fTractionCurveLateral value="0.150000" />
+
+      <!-- Traction bias front (0.0 - 1.0). 0.5 = even. FWD: 0.55+, RWD: 0.48- -->
+      <fTractionBiasFront value="0.485000" />
+
+      <!-- Loss multiplier when off-road. Lower = less grip loss off-road.
+           Typical: 1.5 - 3.0 (sports car: higher, SUV: lower) -->
+      <fTractionLossMult value="2.000000" />
+
+      <!-- ===== SUSPENSION ===== -->
+
+      <!-- Suspension force. Higher = stiffer ride. Typical: 1.5 - 3.5 -->
+      <fSuspensionForce value="2.200000" />
+
+      <!-- Compression/rebound damping. Higher = less bounce. Typical: 1.0 - 3.0 -->
+      <fSuspensionCompDamp value="1.500000" />
+      <fSuspensionReboundDamp value="2.200000" />
+
+      <!-- Maximum height the suspension extends from default (meters).
+           Typical: 0.10 - 0.20 -->
+      <fSuspensionUpperLimit value="0.130000" />
+
+      <!-- Maximum distance suspension compresses (negative value, meters).
+           Typical: -0.08 to -0.15 -->
+      <fSuspensionLowerLimit value="-0.120000" />
+
+      <!-- Ride height (vertical offset of body from wheels, meters).
+           Lower = sportier feel. Typical: -0.01 to -0.05 -->
+      <fSuspensionRaise value="-0.010000" />
+
+      <!-- Suspension bias front (0.0 - 1.0). 0.5 = balanced.
+           Slight front bias (0.50 - 0.55) is common. -->
+      <fSuspensionBiasFront value="0.500000" />
+
+      <!-- Anti-roll bar force. Higher = less body roll. Typical: 0.5 - 1.2 -->
+      <fAntiRollBarForce value="0.800000" />
+      <fAntiRollBarBiasFront value="0.550000" />
+
+      <!-- Roll centre height offset. Affects body roll pivot. Typical: 0.0 - 0.2 -->
+      <fRollCentreHeightFront value="0.100000" />
+      <fRollCentreHeightRear value="0.100000" />
+
+      <!-- ===== DAMAGE ===== -->
+
+      <!-- Collision damage multiplier. Higher = easier to damage. Typical: 0.5 - 1.0 -->
+      <fCollisionDamageMult value="0.700000" />
+
+      <!-- Weapon damage multiplier. Typical: 0.5 - 1.0 -->
+      <fWeaponDamageMult value="1.000000" />
+
+      <!-- Deformation multiplier. Higher = more visual deformation. Typical: 0.5 - 1.0 -->
+      <fDeformationDamageMult value="0.700000" />
+
+      <!-- Engine damage multiplier. Higher = engine breaks easier. Typical: 0.5 - 2.0 -->
+      <fEngineDamageMult value="1.500000" />
+
+      <!-- Petrol tank volume for fire/explosion. Typical: 60 - 80 -->
+      <fPetrolTankVolume value="65.000000" />
+
+      <!-- Oil volume. Typical: 5.0 - 8.0 -->
+      <fOilVolume value="6.000000" />
+
+      <!-- ===== CENTER OF MASS ===== -->
+      <!-- Offset from model origin. Y positive = forward, Z negative = lower (more stable) -->
+      <vecCentreOfMassOffset x="0.000000" y="-0.050000" z="-0.100000" />
+
+      <!-- Inertia multiplier. Higher = harder to rotate. Typical: x=1.0, y=1.0, z=1.0 -->
+      <vecInertiaMultiplier x="1.000000" y="1.200000" z="1.500000" />
+
+      <!-- ===== FLAGS ===== -->
+      <!--
+        Common model flags (hex, combine by adding):
+        0x00000000 — no special flags
+        0x00000020 — IS_VAN
+        0x00000040 — IS_BUS
+        0x00004000 — HAS_TRACKS (tanks)
+        0x00440010 — common sports car combo
+      -->
+      <strModelFlags>0x00440010</strModelFlags>
+
+      <!--
+        Common handling flags:
+        0x00000000 — no special flags
+        0x00000001 — SMOOTH_COMPRESN (smoother suspension)
+        0x00020000 — FREEWHEEL_NO_GAS
+        0x00200000 — NO_HANDBRAKE
+      -->
+      <strHandlingFlags>0x00000001</strHandlingFlags>
+
+      <!-- Damage flags: 0x00000000 = default damage model -->
+      <strDamageFlags>0x00000000</strDamageFlags>
+
+      <!-- AI handling hash: use a base game vehicle closest to yours -->
+      <AIHandling>AI_DEFAULT</AIHandling>
+    </Item>
+  </HandlingData>
+</CHandlingDataMgr>

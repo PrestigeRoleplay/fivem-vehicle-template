@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  carvariations.meta — Defines paint colors, wheel variations, and mod kit links.
+
+  IMPORTANT:
+  - <modelName> must match your vehicle's model name exactly.
+  - <colors> defines the default paint color combos when the vehicle spawns.
+    Each <Item> is a color combination: color1 (primary), color2 (secondary),
+    color3 (pearlescent), color4 (wheel color), interiorColor, dashColor.
+    Color IDs reference the GTA V color palette (0-160).
+  - <kits> links to the mod kit ID from carcols.meta.
+  - <liveries> maps livery numbers to mod slot entries.
+-->
+<CVehicleModelInfoVariation>
+  <variationData>
+    <Item>
+      <!-- Must match <modelName> in vehicles.meta -->
+      <modelName>yourcar</modelName>
+
+      <!-- Default spawn color combinations -->
+      <colors>
+        <!-- White with black secondary -->
+        <Item>
+          <indices content="char_array">
+            <!-- primary, secondary, pearlescent, wheel, interior, dashboard -->
+            0, 0, 0, 0, 0, 0
+          </indices>
+        </Item>
+
+        <!-- Black with dark silver secondary -->
+        <Item>
+          <indices content="char_array">
+            0, 1, 0, 0, 0, 0
+          </indices>
+        </Item>
+
+        <!-- Red with black secondary -->
+        <Item>
+          <indices content="char_array">
+            27, 0, 0, 0, 0, 0
+          </indices>
+        </Item>
+
+        <!-- Dark blue with silver secondary -->
+        <Item>
+          <indices content="char_array">
+            64, 4, 0, 0, 0, 0
+          </indices>
+        </Item>
+      </colors>
+
+      <!-- Link to mod kit defined in carcols.meta -->
+      <kits>
+        <Item value="50001" />
+      </kits>
+
+      <!-- Window tint options (0=None, 1=PureTint, 2=DarkSmoke, 3=LightSmoke, 4=Stock, 5=Limo) -->
+      <windowsWithExposedEdges />
+
+      <!-- Plate configurations -->
+      <plateProbabilities>
+        <Probability>
+          <Name>standardwhite</Name>
+          <Value value="100" />
+        </Probability>
+      </plateProbabilities>
+
+      <!-- Liveries — uncomment if your model supports liveries.
+           Each <Item> corresponds to a livery index (0, 1, 2, etc.)
+           Set FLAG_HAS_LIVERY in vehicles.meta flags to enable.
+      -->
+      <!--
+      <liveries>
+        <Item>
+          <name>Livery 1</name>
+        </Item>
+        <Item>
+          <name>Livery 2</name>
+        </Item>
+      </liveries>
+      -->
+
+      <!-- Siren light settings ID — only needed for emergency vehicles.
+           Reference the <id> from carcols.meta <Lights> section.
+           Remove for civilian vehicles. -->
+      <!--
+      <sirenSettings value="50001" />
+      -->
+    </Item>
+  </variationData>
+</CVehicleModelInfoVariation>

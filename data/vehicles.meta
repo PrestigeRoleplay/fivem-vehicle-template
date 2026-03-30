@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  vehicles.meta — Defines the vehicle's core identity and properties.
+
+  IMPORTANT:
+  - <modelName> must match your YFT model filename (without extension).
+  - <handlingId> must match the <handlingName> in handling.meta.
+  - <gameName> is the display name shown in-game (e.g., spawn menus).
+  - <txdName> must match your YTD texture dictionary filename (without extension).
+  - Replace every instance of "yourcar" with your actual vehicle name.
+-->
+<CVehicleModelInfo__InitDataList>
+  <residentTxd>vehshare</residentTxd>
+  <residentAnims />
+  <InitDatas>
+    <Item>
+      <!-- Model name — must match the .yft filename in /stream/ -->
+      <modelName>yourcar</modelName>
+
+      <!-- Texture dictionary — must match the .ytd filename in /stream/ -->
+      <txdName>yourcar</txdName>
+
+      <!-- Handling ID — must match <handlingName> in handling.meta -->
+      <handlingId>YOURCAR</handlingId>
+
+      <!-- Display name shown in spawn menus and HUD -->
+      <gameName>yourcar</gameName>
+
+      <!-- Vehicle make/manufacturer label (optional, shown in some UIs) -->
+      <vehicleMakeName>YOURMAKER</vehicleMakeName>
+
+      <!-- Expression dictionary/name for animated parts (usually blank for add-ons) -->
+      <expressionDictName>null</expressionDictName>
+      <expressionName>null</expressionName>
+
+      <!-- Animation conversion — use the base GTA vehicle closest to yours -->
+      <animConversionName>SULTAN</animConversionName>
+
+      <!--
+        Vehicle type:
+        VEHICLE_TYPE_CAR, VEHICLE_TYPE_BIKE, VEHICLE_TYPE_BICYCLE,
+        VEHICLE_TYPE_BOAT, VEHICLE_TYPE_TRAIN, VEHICLE_TYPE_HELI,
+        VEHICLE_TYPE_PLANE, VEHICLE_TYPE_SUBMARINE, VEHICLE_TYPE_TRAILER
+      -->
+      <type>VEHICLE_TYPE_CAR</type>
+
+      <!-- Plate type: VPT_FRONT_AND_BACK_PLATES, VPT_FRONT_ONLY, VPT_BACK_ONLY, VPT_NONE -->
+      <plateType>VPT_FRONT_AND_BACK_PLATES</plateType>
+
+      <!-- Dashboard type — affects the in-car speedometer/HUD -->
+      <dashboardType>VDT_SULTAN</dashboardType>
+
+      <!--
+        Vehicle class — determines category in menus and police dispatch:
+        VC_SPORT, VC_SUPER, VC_MUSCLE, VC_SEDAN, VC_COMPACT, VC_SUV,
+        VC_COUPE, VC_OFF_ROAD, VC_VAN, VC_EMERGENCY, VC_MOTORCYCLE, etc.
+      -->
+      <vehicleClass>VC_SPORT</vehicleClass>
+
+      <!-- Wheel type: VWT_SPORT, VWT_MUSCLE, VWT_LOWRIDER, VWT_SUV, VWT_OFFROAD, VWT_TUNER, VWT_BIKE, VWT_HIEND -->
+      <wheelType>VWT_SPORT</wheelType>
+
+      <!-- Seat layout: YOURCAR_YOURCAR_YOURCAR or use a base game layout -->
+      <layoutName>LAYOUT_STANDARD</layoutName>
+
+      <!-- Minimum/maximum number of occupants -->
+      <minSeatCount value="1" />
+      <maxSeatCount value="4" />
+
+      <!-- Drive train and engine: affects sound, performance display -->
+      <diffuseColor value="0xFFFFFFFF" />
+      <defaultBodyHealth value="1000.0" />
+
+      <!-- Swankness — higher values mean AI treat it as more expensive (1-5) -->
+      <swankness>SWANKNESS_3</swankness>
+
+      <!-- Flags — common vehicle flags. Combine with spaces. -->
+      <!--
+        FLAG_SPORTS         — AI treats as sporty
+        FLAG_HAS_LIVERY     — vehicle supports liveries
+        FLAG_NO_BROKEN_DOWN_SCENARIO — AI won't abandon this vehicle on roadsides
+        FLAG_IS_INTRANSIENT — vehicle won't despawn
+      -->
+      <flags>FLAG_SPORTS</flags>
+    </Item>
+  </InitDatas>
+</CVehicleModelInfo__InitDataList>
