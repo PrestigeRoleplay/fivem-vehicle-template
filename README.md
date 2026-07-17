@@ -115,6 +115,7 @@ Defines default spawn colors, linked mod kits, and optional liveries.
 - [FiveM Vehicle Validator](https://github.com/PrestigeRoleplay/fivem-vehicle-validator) — Validate your resource files for common errors
 - [FiveMRides Optimizer](https://fivemrides.com/optimizer/) — Optimize textures and models before deploying to your server
 - [FiveMRides Guides](https://fivemrides.com) — Tutorials and documentation for FiveM vehicle development
+- [FiveM Car Not Spawning Guide](https://fivemrides.com/fivem-car-not-spawning/) - If your finished resource will not spawn in-game, the 9-cause diagnostic checklist
 - [FiveM Documentation](https://docs.fivem.net/docs/game-references/data-files/) — Official data file reference
 - [GTA V Vehicle Color IDs](https://wiki.rage.mp/index.php?title=Vehicle_Colors) — Color palette reference for carvariations.meta
 
