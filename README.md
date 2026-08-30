@@ -119,6 +119,10 @@ Defines default spawn colors, linked mod kits, and optional liveries.
 - [FiveM Documentation](https://docs.fivem.net/docs/game-references/data-files/) — Official data file reference
 - [GTA V Vehicle Color IDs](https://wiki.rage.mp/index.php?title=Vehicle_Colors) — Color palette reference for carvariations.meta
 
+## GTA V Enhanced (gen9) note
+
+This template layout works on the FiveM GTA V Enhanced client too, but the stream/ assets must be Enhanced builds: Legacy YFT/YTD files never load there. Convert with Alchemist (refine, then convert), test in game, and if the car spawns silent, remap `<audioNameHash>` away from DLC banks. Full walkthrough: [FiveM Enhanced vehicles guide](https://fivemrides.com/fivem-enhanced-vehicles-guide/).
+
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
