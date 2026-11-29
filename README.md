@@ -6,21 +6,21 @@ A ready-to-use starter template for creating FiveM vehicle resources. Includes a
 
 1. **Click "Use this template"** on GitHub (or clone/download this repo).
 2. **Rename the folder** to your vehicle's resource name (e.g., `2024lamborghini`).
-3. **Replace placeholder names** — find and replace `yourcar` and `YOURCAR` in all meta files with your vehicle's model name.
-4. **Add your model files** — drop your `.yft`, `.ytd`, and `.ydr` files into the `stream/` folder.
+3. **Replace placeholder names** - find and replace `yourcar` and `YOURCAR` in all meta files with your vehicle's model name.
+4. **Add your model files** - drop your `.yft`, `.ytd`, and `.ydr` files into the `stream/` folder.
 5. **Edit the meta files** to match your vehicle's properties (handling, colors, mods, etc.).
 6. **Update `fxmanifest.lua`** with your author name, description, and version.
 7. **Drop the folder** into your server's `resources/` directory.
 8. **Add** `ensure yourcar` to your `server.cfg`.
 9. **Restart the server** and spawn with `/spawn yourcar` (or your admin menu).
 
-> Skip the manual setup — use [FiveMRides Converter](https://fivemrides.com/converter/) to auto-generate everything from a raw vehicle ZIP.
+> Skip the manual setup - use [FiveMRides Converter](https://fivemrides.com/converter/) to auto-generate everything from a raw vehicle ZIP.
 
 ## File Structure
 
 ```
 yourcar/
-  fxmanifest.lua          # Resource manifest — tells FiveM what files to load
+  fxmanifest.lua          # Resource manifest - tells FiveM what files to load
   data/
     vehicles.meta          # Vehicle identity, type, class, seats, flags
     handling.meta          # Physics, engine, braking, suspension, traction
@@ -37,7 +37,7 @@ yourcar/
 
 ### vehicles.meta
 
-Defines what the vehicle *is* — its name, type, class, and display properties.
+Defines what the vehicle *is* - its name, type, class, and display properties.
 
 | Field | Description |
 |-------|-------------|
@@ -53,7 +53,7 @@ Defines what the vehicle *is* — its name, type, class, and display properties.
 
 ### handling.meta
 
-Controls how the vehicle drives — physics, power, grip, and suspension.
+Controls how the vehicle drives - physics, power, grip, and suspension.
 
 | Field | Description | Typical Range |
 |-------|-------------|---------------|
@@ -100,24 +100,29 @@ Defines default spawn colors, linked mod kits, and optional liveries.
 
 ## Common Mistakes
 
-- **Name mismatch** — `modelName`, `txdName`, `handlingId`, and your stream filenames must all match. This is the number one cause of invisible vehicles.
-- **Missing `_hi` model** — If your vehicle has a `_hi.yft` (high-detail LOD), it must be in the `stream/` folder or the game will show the vehicle with no detail up close.
-- **Duplicate mod kit IDs** — If two resources use the same `carcols.meta` kit ID, one will silently override the other. Always use unique IDs above 50000.
-- **Handling not loading** — `handlingId` in vehicles.meta is case-sensitive and must match `handlingName` in handling.meta exactly.
-- **Vehicle spawns but falls through ground** — Usually a collision model (`.ybn`) issue, or the `_hi.yft` is missing/corrupt.
-- **No textures / pink vehicle** — `txdName` does not match the `.ytd` filename, or the `.ytd` is missing from `stream/`.
-- **Emergency lights not working** — You need both the `<Lights>` section in carcols.meta and `<sirenSettings>` in carvariations.meta pointing to the same ID.
-- **Oversized textures** — FiveM caps vehicle textures at 1024px (512px for RGBA). Larger textures waste VRAM with no visual benefit.
+- **Name mismatch** - `modelName`, `txdName`, `handlingId`, and your stream filenames must all match. This is the number one cause of invisible vehicles.
+- **Missing `_hi` model** - If your vehicle has a `_hi.yft` (high-detail LOD), it must be in the `stream/` folder or the game will show the vehicle with no detail up close.
+- **Duplicate mod kit IDs** - If two resources use the same `carcols.meta` kit ID, one will silently override the other. Always use unique IDs above 50000.
+- **Handling not loading** - `handlingId` in vehicles.meta is case-sensitive and must match `handlingName` in handling.meta exactly.
+- **Vehicle spawns but falls through ground** - Usually a collision model (`.ybn`) issue, or the `_hi.yft` is missing/corrupt.
+- **No textures / pink vehicle** - `txdName` does not match the `.ytd` filename, or the `.ytd` is missing from `stream/`.
+- **Emergency lights not working** - You need both the `<Lights>` section in carcols.meta and `<sirenSettings>` in carvariations.meta pointing to the same ID.
+- **Oversized textures** - FiveM caps vehicle textures at 1024px (512px for RGBA) by default. Larger textures waste VRAM.
 
 ## Useful Links
 
-- [FiveMRides Converter](https://fivemrides.com/converter/) — Auto-generate a complete FiveM resource from a raw vehicle ZIP
-- [FiveM Vehicle Validator](https://github.com/PrestigeRoleplay/fivem-vehicle-validator) — Validate your resource files for common errors
-- [FiveMRides Optimizer](https://fivemrides.com/optimizer/) — Optimize textures and models before deploying to your server
-- [FiveMRides Guides](https://fivemrides.com) — Tutorials and documentation for FiveM vehicle development
-- [FiveM Car Not Spawning Guide](https://fivemrides.com/fivem-car-not-spawning/) - If your finished resource will not spawn in-game, the 9-cause diagnostic checklist
-- [FiveM Documentation](https://docs.fivem.net/docs/game-references/data-files/) — Official data file reference
-- [GTA V Vehicle Color IDs](https://wiki.rage.mp/index.php?title=Vehicle_Colors) — Color palette reference for carvariations.meta
+- [FiveM Vehicle Validator](https://github.com/PrestigeRoleplay/fivem-vehicle-validator) - Validate your resource files for common errors
+- [FiveM Documentation](https://docs.fivem.net/docs/game-references/data-files/) - Official data file reference
+- [GTA V Vehicle Color IDs](https://wiki.rage.mp/wiki/Vehicle_Colors) - Color palette reference for carvariations.meta
+
+## Related
+
+- [FiveM Converter](https://fivemrides.com/converter/) - generates the metas, engine sound, handling preset and fxmanifest from a raw vehicle ZIP.
+- [How to install custom cars on FiveM](https://fivemrides.com/how-to-install-fivem-cars/) - getting a finished resource onto your server.
+- [FiveM car not spawning: 9 causes and fixes](https://fivemrides.com/fivem-car-not-spawning/) - the diagnostic checklist for when your resource will not spawn.
+- [FiveM add-on cars explained](https://fivemrides.com/fivem-addon-cars/) - add-on versus replace, and why the model name matters.
+- [FiveM glossary](https://fivemrides.com/fivem-glossary/) - YTD, YFT, LOD, modkit, add-on vs replace and other terms used above.
+- [Ready-made FiveM cars](https://fivemrides.com/) - debadged vehicle resources already packaged in this layout.
 
 ## GTA V Enhanced (gen9) note
 
